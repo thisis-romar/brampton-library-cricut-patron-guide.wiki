@@ -1,6 +1,6 @@
 # 04.01 · Single Scoring Wheel
 
-**Design Space operation or tool type:** Score · [Printable guide, page 7](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=7)
+**Design Space operation or tool type:** Score · [Printable guide, page 7](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=7)
 
 The QuickSwap wheel marked 01 creates one crease for folds in lighter stock. Use Score and the matching material preset.
 

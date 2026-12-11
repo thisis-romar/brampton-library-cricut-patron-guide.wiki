@@ -1,6 +1,6 @@
 # 01 · Universal Pen Adapter
 
-**Design Space operation or tool type:** Draw / write · [Printable guide, page 3](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=3)
+**Design Space operation or tool type:** Draw / write · [Printable guide, page 3](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=3)
 
 The white adapter fits designated newer pens into compatible earlier Cricut machines. The Maker 5 takes compatible snap-in pens directly. This photographed adapter is a provisional identification; verify its markings or packaging with staff before use.
 

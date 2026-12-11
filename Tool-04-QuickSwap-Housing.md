@@ -1,6 +1,6 @@
 # 04 · QuickSwap Housing
 
-**Design Space operation or tool type:** Interchangeable housing · [Printable guide, page 6](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=6)
+**Design Space operation or tool type:** Interchangeable housing · [Printable guide, page 6](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=6)
 
 One geared housing holds interchangeable tips. With the housing removed from the clamp, use its release button to change the tip on a work surface. Verify the tip is seated before reinstalling.
 

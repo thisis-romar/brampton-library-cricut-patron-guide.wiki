@@ -1,6 +1,6 @@
 # References and staff review
 
-[Printable guide, page 13](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=13) includes the full web addresses for readers with printed copies.
+[Printable guide, page 13](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=13) includes the full web addresses for readers with printed copies.
 
 ## Inventory limitations and review
 

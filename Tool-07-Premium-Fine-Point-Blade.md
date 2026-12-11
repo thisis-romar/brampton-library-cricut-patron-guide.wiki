@@ -1,6 +1,6 @@
 # 07 · Premium Fine-Point Blade
 
-**Design Space operation or tool type:** Basic Cut / Print Then Cut · [Printable guide, page 12](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=12)
+**Design Space operation or tool type:** Basic Cut / Print Then Cut · [Printable guide, page 12](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=12)
 
 The silver housing is used for precision cuts on supported papers, vinyl, cardstock and iron-on. Select the material and mat in Design Space. Ask staff before replacing a worn blade.
 

@@ -1,6 +1,6 @@
 # 04.02 · Double Scoring Wheel
 
-**Design Space operation or tool type:** Score · [Printable guide, page 8](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=8)
+**Design Space operation or tool type:** Score · [Printable guide, page 8](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=8)
 
 The QuickSwap wheel marked 02 makes two parallel creases in thicker or coated stock. Follow Design Space prompts for folding, orientation and mirroring when applicable.
 

@@ -8,4 +8,4 @@ Use the PNG from the [file picker in the README](https://github.com/thisis-romar
 
 For manual trimming, use the US Letter PDF, not the guide preview. Print at Actual Size (100%) and measure the 50 mm check line on a plain-paper proof.
 
-Each version has 60 tool stickers and one Library logo sample. Leave samples unapplied unless staff approve. [See the sticker-to-tool photo key (p. 15)](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=15).
+Each version has 60 tool stickers and one Library logo sample. Leave samples unapplied unless staff approve. [See the sticker-to-tool photo key (p. 15)](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=15).
