@@ -1,0 +1,6 @@
+# Print and Cut
+
+- [Registered Cricut upload PNG](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/labels/Cricut_Labels_V4_Brampton_Library_Print_Then_Cut_300dpi_Colour_Logo.png): Upload as a Flat Graphic / Print Then Cut image. Set the canvas width to 129.2 mm with proportions locked, approximately 109 mm tall. Prepare one US Letter sheet with Mirror off.
+- Print directly from Design Space, in colour, on matte, laser-compatible blank sticker stock. Match US Letter in the printer dialog and do not scale or crop it. Design Space prints the registration marks. Print before loading the cutter; make one material test to confirm the cut depth and liner hold.
+- [US Letter manual-trim PDF](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/labels/Cricut_Labels_V4_Brampton_Library_US_Letter_Colour_Logo.pdf) and [editable print SVG](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/labels/Cricut_Labels_V4_Brampton_Library_US_Letter_Colour_Logo.svg): print Actual Size, verify the 50 mm reference on a plain-paper proof. Neither is a substitute for the registered Cricut print.
+- The sheet contains 60 tool labels and one full-colour Library logo sample. Leave samples unapplied unless staff approve placement and use.
