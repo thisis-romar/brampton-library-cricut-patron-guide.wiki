@@ -1,11 +1,18 @@
-# Brampton Library Cricut patron guide
+# Cricut Maker 5 patron guide
 
-An unsolicited Cricut Maker 5 tool guide and optional label samples, prepared by [Romar Johnson](https://github.com/thisis-romar) for Brampton Library staff review. This is an independent patron draft, not a Library publication, and is not commissioned or endorsed by the Library.
+Browse the [printable guide](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.6_Patron_Draft.pdf) by topic or look up a tool by the ID on its sample label.
 
-- [Read or download the v1.5 guide](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.5_Patron_Draft.pdf)
-- [Print and Cut](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Print-and-Cut)
-- [References and Staff Review](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/References-and-Staff-Review)
+| In the Wiki | In the PDF |
+| --- | --- |
+| [Makerspace access and setup](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Makerspace-Access-and-Setup) | Page 2 |
+| [Tool index: seven primary IDs and three QuickSwap tips](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Index) | Pages 3–12 |
+| [References and staff review](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/References-and-Staff-Review) | Page 13 |
+| [Tool labels and sticker sheet](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Labels-and-Sticker-Sheet) | Page 14 |
 
-The guide includes ten tool pages with original YouTube thumbnails and QR codes, plus fifteen named written sources with printed URLs. Check local rules and equipment with staff, and leave the optional labels unapplied unless staff approve.
+[Print and Cut](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Print-and-Cut) is a separate production appendix with the sticker files and Cricut settings.
 
-The [repository documentation](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/tree/main/docs) is the versioned reference. Third-party marks and thumbnails retain their respective ownership.
+| [Open PDF to print](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.6_Patron_Draft.pdf) | [Romar Johnson · github.com/thisis-romar](https://github.com/thisis-romar) |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/thisis-romar/brampton-library-cricut-patron-guide/main/guide/qr/print-guide-qr.png" alt="QR: open the printable guide" width="132"> | <img src="https://raw.githubusercontent.com/thisis-romar/brampton-library-cricut-patron-guide/main/guide/qr/github-profile-qr.png" alt="QR: open Romar Johnson's GitHub profile" width="132"> |
+
+**Independent patron guide for Brampton Library staff review.** Prepared by Romar Johnson. Not commissioned or endorsed by the Library.
