@@ -1,6 +1,6 @@
 # 06 · Maker 5 Scoring Tool
 
-**Design Space operation or tool type:** Score · [Printable guide, page 11](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf#page=11)
+**Design Space operation or tool type:** Score · [Printable guide, page 11](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=11)
 
 The one-piece scoring tool creates a single crease. Before use, ask staff to verify the rounded point and the broken-line scoring icon. The identification remains provisional.
 

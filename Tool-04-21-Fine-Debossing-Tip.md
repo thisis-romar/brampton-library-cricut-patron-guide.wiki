@@ -1,6 +1,6 @@
 # 04.21 · Fine Debossing Tip
 
-**Design Space operation or tool type:** Deboss · [Printable guide, page 9](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf#page=9)
+**Design Space operation or tool type:** Deboss · [Printable guide, page 9](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=9)
 
 The QuickSwap tip marked 21 presses recessed lines into supported stock. Select Deboss and an approved material preset.
 
