@@ -7,3 +7,5 @@ The companion sticker sheet helps patrons and staff match a tool to the right in
 - **How to print:** use the sticker PDF at Actual Size for manual trimming, or use Design Space to generate a registered print for machine cutting.
 
 [Open the tool index](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Index) · [Open Print and Cut instructions](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Print-and-Cut)
+
+[Separate label 08 supplement](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/labels/Foil_Transfer_08_US_Letter.pdf) for the Foil Transfer Tool.
