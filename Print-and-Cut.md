@@ -1,6 +1,6 @@
 # Print and Cut
 
-[What the sticker sheet is for](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Labels-and-Sticker-Sheet) · [Printable guide, page 14](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.8_Patron_Draft.pdf#page=14)
+[What the sticker sheet is for](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Labels-and-Sticker-Sheet) · [Printable guide, page 14](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf#page=14)
 
 - [Registered Cricut upload PNG](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/labels/Cricut_Labels_V4_Brampton_Library_Print_Then_Cut_300dpi_Colour_Logo.png): Upload as a Flat Graphic / Print Then Cut image. Set the canvas width to 129.2 mm with proportions locked, approximately 109 mm tall. Prepare one US Letter sheet with Mirror off.
 - Print directly from Design Space, in colour, on matte, laser-compatible blank sticker stock. Match US Letter in the printer dialog and do not scale or crop it. Design Space prints the registration marks. Print before loading the cutter; make one material test to confirm the cut depth and liner hold.

@@ -9,4 +9,4 @@
 ### Print files
 
 - [Print and Cut](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Print-and-Cut)
-- [Printable guide PDF](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.8_Patron_Draft.pdf)
+- [Printable guide PDF](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf)
