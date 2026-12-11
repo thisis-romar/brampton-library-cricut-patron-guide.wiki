@@ -1,6 +1,6 @@
 # Makerspace access and setup
 
-[Printable guide, page 2](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.7_Patron_Draft.pdf#page=2). Check the Library’s current access rules, hours and tool availability before visiting. The guide names Chinguacousy, Four Corners and Springdale; it does not identify the branch shown in the photographs.
+[Printable guide, page 2](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.8_Patron_Draft.pdf#page=2). Check the Library’s current access rules, hours and tool availability before visiting. The guide names Chinguacousy, Four Corners and Springdale; it does not identify the branch shown in the photographs.
 
 1. **Prepare your file.** Bring your project in a supported format such as SVG, DXF, PNG or JPG. In Cricut Design Space, set the operation on each layer and attach layers that must stay aligned.
 2. **Choose the machine and material.** Select Maker 5 and the actual material. Ask staff to confirm the accessory, compatible stock and mat. Bring a sample for a test cut if using your own material.

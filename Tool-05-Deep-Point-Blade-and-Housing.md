@@ -1,6 +1,6 @@
 # 05 · Deep-Point Blade and Housing
 
-**Design Space operation or tool type:** Basic Cut · [Printable guide, page 10](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.7_Patron_Draft.pdf#page=10)
+**Design Space operation or tool type:** Basic Cut · [Printable guide, page 10](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/blob/main/guide/Brampton_Library_Cricut_Tool_Guide_V1.8_Patron_Draft.pdf#page=10)
 
 The black housing holds the Deep-Point Blade for supported heavier stock. Check compatibility and mat selection before cutting. Do not interchange deep-point and fine-point blades.
 
